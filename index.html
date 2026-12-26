@@ -6,7 +6,7 @@
   <meta name="description" content="Joan Tan: Solutions Engineer, consultant and curious builder. Portfolio of enterprise solutioning and hands-on AI experiments.">
   <title>Joan Tan | Solutions Engineer &amp; AI Builder</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/styles.css?v=enterprise-dialog-v1">
+  <link rel="stylesheet" href="css/styles.css?v=20261226-cases">
 </head>
 <body>
   <a class="skip" href="#main">Skip to main content</a>
@@ -147,24 +147,43 @@
         </div>
         <div class="technical-foot">
           <p>Some of my experiments are prototypes, some are deployed products. I care about understanding the problem, validating the approach and learning through building.</p>
-          <a href="#enterprise" class="link">Enterprise problem-solving <span class="arrow">↓</span></a>
+          <a href="#enterprise" class="link">Selected case studies <span class="arrow">↓</span></a>
         </div>
       </div>
     </section>
 
-    <section class="section case" id="enterprise">
+    <section class="section case" id="enterprise" aria-labelledby="case-studies-title">
       <div class="shell">
-        <div class="case-head">
-          <div>
-            <div class="eyebrow">Enterprise case study</div>
-            <h2 class="section-title">AI quality reviews with customer privacy in mind</h2>
-            <p class="lede">I designed a way for a Korean e-commerce company to connect CRM and contact centre data while limiting the personal information shared with the AI platform.</p>
-          </div>
-          <div class="case-result"><strong>10-week</strong><span>Proof of concept secured</span></div>
+        <div class="case-studies-heading">
+          <div class="eyebrow">Selected case studies</div>
+          <h2 class="section-title" id="case-studies-title">Solving for real outcomes.</h2>
+          <p class="lede">From enterprise AI architecture to partner-led CRM transformation and customer experience.</p>
         </div>
-        <div class="case-bottom">
-          <span class="small">Anonymised case study · REST APIs · CRM · Middleware · Data privacy</span>
-          <button class="link" type="button" data-dialog="enterprise-detail">Read the case study <span class="arrow">↗</span></button>
+        <div class="case-studies-grid">
+          <article class="case-study-card">
+            <p class="case-study-meta">Gong · Enterprise AI architecture</p>
+            <h3>AI quality reviews with customer privacy in mind</h3>
+            <p class="case-study-summary">I designed a privacy-conscious integration for a Korean e-commerce company to connect CRM and contact centre data for AI-powered quality assurance.</p>
+            <div class="case-study-result"><strong>10-week</strong><span>Proof of concept secured</span></div>
+            <p class="case-study-tags">REST APIs · Middleware · Privacy</p>
+            <button class="link" type="button" data-dialog="enterprise-detail" aria-label="Read the AI quality reviews case study">Read the case study <span class="arrow" aria-hidden="true">↗</span></button>
+          </article>
+          <article class="case-study-card">
+            <p class="case-study-meta">HubSpot · Partner-led transformation</p>
+            <h3>Unifying parent engagement across a preschool network</h3>
+            <p class="case-study-summary">I worked with an implementation partner to bring marketing, parent enquiries and frontline CRM into a shared solution for a government-linked education organisation.</p>
+            <div class="case-study-result"><strong>1 to all</strong><span>Preschool subsidiaries served</span></div>
+            <p class="case-study-tags">CRM strategy · Automation · Partner co-delivery</p>
+            <button class="link" type="button" data-dialog="preschool-detail" aria-label="Read the preschool CRM case study">Read the case study <span class="arrow" aria-hidden="true">↗</span></button>
+          </article>
+          <article class="case-study-card">
+            <p class="case-study-meta">Guardian · Digital strategy</p>
+            <h3>Turning customer insights into e-commerce growth</h3>
+            <p class="case-study-summary">I helped translate customer journey insights into UX and digital optimisation initiatives that improved Guardian's online shopping experience.</p>
+            <div class="case-study-result"><strong>+7%</strong><span>E-commerce conversion rate uplift</span></div>
+            <p class="case-study-tags">Customer journey · UX · Digital strategy</p>
+            <button class="link" type="button" data-dialog="guardian-detail" aria-label="Read the Guardian e-commerce case study">Read the case study <span class="arrow" aria-hidden="true">↗</span></button>
+          </article>
         </div>
       </div>
     </section>
@@ -402,31 +421,97 @@
     </div>
   </dialog>
 
-  <dialog id="enterprise-detail" aria-labelledby="enterprise-title">
+  <dialog class="case-study-dialog" id="enterprise-detail" aria-labelledby="enterprise-title">
     <div class="dialog-inner">
-      <div class="dialog-top"><div class="eyebrow">Anonymised enterprise case study</div><button class="dialog-close" type="button" aria-label="Close case study">×</button></div>
+      <div class="dialog-top"><div class="eyebrow">Gong · Anonymised enterprise case study</div><button class="dialog-close" type="button" aria-label="Close case study">×</button></div>
       <h2 id="enterprise-title">Building an integration around privacy constraints</h2>
+      <p class="case-dialog-lede">How a customer-owned integration made AI-powered quality reviews technically feasible for an advertising sales organisation at a major Korean e-commerce company.</p>
+
       <h3>The challenge</h3>
-      <p>The company wanted to use AI to assess customer conversations. The integration needed to match each conversation to the right Salesforce record while sharing as little personal data as possible.</p>
-      <h3>My role</h3>
-      <p>I worked with the customer and our technical teams to define privacy requirements, map identities across systems and validate the proposed REST API integration.</p>
-      <div class="architecture">
-        <h3>Privacy-sensitive integration design</h3>
-        <div class="small on-dark">Simplified conceptual architecture</div>
+      <p>Sales managers wanted to evaluate conversations at scale, identify coaching opportunities and improve sales effectiveness. Manual quality reviews covered only around 2% of conversations. At the same time, the organisation could not permit names, email addresses or phone numbers to be stored in the AI platform, making standard integration paths unsuitable.</p>
+      <p>Business sponsorship was strong, but the implementation ownership was unclear. The customer expected a vendor-led integration, while its engineering team had competing priorities. A viable approach needed to give that team a concrete design it could validate and build.</p>
+
+      <h3>My role &amp; approach</h3>
+      <p>As the technical lead, I took ownership of defining the end-to-end solution, rather than leaving the customer to solve the integration independently.</p>
+      <ol class="case-approach">
+        <li><strong>Uncover the constraints.</strong> Mapped the business objectives, data restrictions, source systems and stakeholder responsibilities to identify why the standard integration would not work.</li>
+        <li><strong>Reimagine the integration.</strong> Worked backwards from the required call-ingestion payload, researching the available CRM and contact centre APIs. Designed a customer-hosted middleware blueprint to match records using permitted identifiers, remove restricted personal information, transform fields and construct the data payload.</li>
+        <li><strong>Align and mobilise.</strong> Validated feasibility with Product Engineering and consulted Legal and Security on privacy considerations. Partnered with the account executive to engage the customer's Head of Engineering, present the blueprint and align technical ownership.</li>
+        <li><strong>Define success.</strong> Worked with Value Engineering to frame the pilot around measurable leading indicators, including review coverage, coaching insights and administrative effort.</li>
+      </ol>
+
+      <div class="architecture" aria-label="Illustrative privacy-sensitive integration architecture">
+        <h3>Customer-hosted integration</h3>
+        <div class="small on-dark">Simplified conceptual data flow</div>
         <div class="diagram">
           <div class="sources">
-            <div class="arch-node">CRM<small>Salesforce</small></div>
-            <div class="arch-node">Contact centre<small>Conversation data</small></div>
+            <div class="arch-node">CRM<small>Record identifiers and selected context</small></div>
+            <div class="arch-node">Contact centre<small>Permitted conversation data</small></div>
           </div>
-          <div class="arch-connect">→</div>
-          <div class="arch-node core">Custom middleware<small>Mapping &amp; privacy controls</small></div>
-          <div class="arch-connect">→</div>
-          <div class="arch-node">AI platform<small>REST API integration</small></div>
+          <div class="arch-connect" aria-hidden="true">→</div>
+          <div class="arch-node core">Customer middleware<small>Match identifiers · filter PII · map fields · build payload</small></div>
+          <div class="arch-connect" aria-hidden="true">→</div>
+          <div class="arch-node">AI platform<small>API ingestion and quality analysis</small></div>
         </div>
-        <div class="constraint"><span style="color:var(--lime)">◈</span><span>Data minimisation and identity mapping were core design constraints. Customer details are intentionally omitted.</span></div>
+        <div class="constraint"><span style="color:var(--lime)" aria-hidden="true">◈</span><span>Identity mapping and data minimisation were central to the proposed architecture. Customer details and sensitive implementation specifics are intentionally omitted.</span></div>
+      </div>
+
+      <h3>Outcome &amp; early pilot results</h3>
+      <div class="case-dialog-results">
+        <div><strong>10 weeks</strong><span>Technical proof of concept secured</span></div>
+        <div><strong>~2% to 100%</strong><span>Manual review coverage to AI-assisted analysis of calls in scope</span></div>
+      </div>
+      <p>The design helped secure a 10-week POC. During the pilot, the team moved from manually reviewing approximately 2% of conversations to using AI to analyse and score 100% of calls in scope. Early insights gave sales managers greater visibility into where conversations encountered friction, from opening to pitch to conversion.</p>
+      <p class="notice">These were early pilot findings, not a claim of completed production rollout, conversion improvement or final commercial results.</p>
+
+      <h3>What I took away</h3>
+      <p>Complexity becomes more manageable when you make the path forward visible. A solutions engineer's value lies not only in knowing their product, but also in understanding adjacent systems, validating assumptions and bringing the right people together to take the next step.</p>
+    </div>
+  </dialog>
+
+  <dialog class="case-study-dialog" id="preschool-detail" aria-labelledby="preschool-title">
+    <div class="dialog-inner">
+      <div class="dialog-top"><div class="eyebrow">HubSpot · Anonymised partner-led case study</div><button class="dialog-close" type="button" aria-label="Close case study">×</button></div>
+      <h2 id="preschool-title">Unifying parent engagement across a preschool network</h2>
+      <p class="case-dialog-lede">How a CRM and automation strategy developed with an implementation partner grew from one subsidiary into a shared frontline solution.</p>
+      <h3>The challenge</h3>
+      <p>A government-linked education organisation needed a more connected way to manage its preschool subsidiaries' parent interactions. Its needs went beyond marketing automation: frontline staff also needed a reliable place to track parent enquiries, requests and follow-ups, with a unified view of parent and student relationships.</p>
+      <h3>My role &amp; approach</h3>
+      <p>I worked with an implementation partner to co-sell the solution and translate business requirements into a CRM and workflow strategy covering marketing and day-to-day frontline operations.</p>
+      <ul class="case-approach">
+        <li><strong>Connected marketing and CRM.</strong> Shaped an approach that brought marketing engagement, enquiry handling and ongoing parent communication together.</li>
+        <li><strong>Designed around frontline needs.</strong> Helped define workflows and automation to track parent asks and requests, support follow-ups and make relevant information available in one place.</li>
+        <li><strong>Collaborated on delivery.</strong> Worked with the partner on solutioning and delivery strategy, starting with one subsidiary before the wider rollout.</li>
+      </ul>
+      <div class="case-process" aria-label="Rollout from one subsidiary to all preschool subsidiaries">
+        <div><strong>One subsidiary</strong><span>Initial implementation</span></div>
+        <span class="case-process-arrow" aria-hidden="true">→</span>
+        <div><strong>All preschool subsidiaries</strong><span>Organisation-wide rollout</span></div>
       </div>
       <h3>Outcome</h3>
-      <p>I helped secure a 10-week proof of concept to evaluate the design.</p>
+      <p>The initial implementation expanded to all preschool subsidiaries. HubSpot became their frontline CRM, providing staff with a single source of truth for parent enquiries, requests and relevant parent-student information.</p>
+      <h3>What I took away</h3>
+      <p>Good solution design considers what happens after the sale. Working closely with an implementation partner and addressing the daily needs of the people using the CRM helped turn an initial deployment into a scalable solution.</p>
+    </div>
+  </dialog>
+
+  <dialog class="case-study-dialog" id="guardian-detail" aria-labelledby="guardian-title">
+    <div class="dialog-inner">
+      <div class="dialog-top"><div class="eyebrow">Guardian · Digital strategy and customer experience</div><button class="dialog-close" type="button" aria-label="Close case study">×</button></div>
+      <h2 id="guardian-title">Turning customer insights into e-commerce growth</h2>
+      <p class="case-dialog-lede">Applying customer journey insights to improve the online shopping experience and deliver a measurable commercial outcome.</p>
+      <h3>The challenge</h3>
+      <p>Guardian wanted to improve the effectiveness of its e-commerce experience and convert more online shoppers into customers.</p>
+      <h3>My role &amp; approach</h3>
+      <p>As part of my earlier work in digital strategy and client leadership, I contributed to analysing the customer journey and translating those findings into user experience improvements and digital optimisation initiatives.</p>
+      <p>The focus was on understanding the experience from the customer's perspective and using that understanding to guide practical improvements to the website, rather than treating conversion as a purely marketing metric.</p>
+      <h3>Outcome</h3>
+      <div class="case-dialog-results case-dialog-results-single">
+        <div><strong>+7%</strong><span>Increase in e-commerce conversion rate</span></div>
+      </div>
+      <p>The work contributed to a 7% uplift in Guardian's e-commerce conversion rate.</p>
+      <h3>What I took away</h3>
+      <p>Understanding how people behave is a powerful foundation for designing better digital experiences. It is a perspective I continue to apply in technology consulting and product development today.</p>
     </div>
   </dialog>
 
