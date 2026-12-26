@@ -86,3 +86,12 @@ dialog{max-width:min(780px,calc(100% - 32px));max-height:85vh;width:780px;border
 .exploring-details .exploring-resources{font-size:13px;line-height:1.75;margin:0;list-style:none;padding:0}
 .exploring-details p.exploring-resources+p.exploring-resources{margin-top:5px}
 @media(max-width:760px){.exploring-grid{grid-template-columns:1fr;gap:12px}.exploring-card{padding:17px}.exploring-card>p{flex:none}}
+
+#enterprise-detail h3 { margin: 16px 0 4px; }
+#enterprise-detail .architecture { margin-top: 16px; }
+#enterprise-detail .architecture h3 { margin: 0; color: inherit; }
+@media (max-width: 660px) {
+  .diagram { grid-template-columns: 1fr; }
+  .arch-connect { transform: rotate(90deg); }
+  .proof-item:nth-child(2) strong { font-size: min(5.7vw, 29px); }
+}
