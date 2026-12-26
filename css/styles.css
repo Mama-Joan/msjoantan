@@ -63,3 +63,9 @@ dialog{max-width:min(780px,calc(100% - 32px));max-height:85vh;width:780px;border
 .speaking-card p{font-size:15px;color:var(--muted);line-height:1.55}
 .speaking-card .link{font-size:14px;margin-top:auto;padding-top:16px}
 @media(max-width:660px){.speaking{margin-top:35px;padding-top:29px}.speaking-grid{grid-template-columns:1fr}.speaking-title{margin-bottom:18px}.speaking-card{padding:17px}}
+
+/* Beyond Work: retain the journal-style collage and each photo's natural framing. */
+.life-photos{grid-template-columns:1.25fr .9fr;align-items:center;gap:14px}
+.life-photos .photo-slot.has-photo{min-height:0;padding:0;display:block;background:var(--sage);box-shadow:0 4px 14px #171e1b12}
+.life-photos .photo-slot.has-photo img{position:static;display:block;width:100%;height:auto;object-fit:contain}
+@media(max-width:660px){.life-photos{gap:12px}}
