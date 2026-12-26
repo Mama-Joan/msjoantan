@@ -51,3 +51,15 @@ dialog{max-width:min(780px,calc(100% - 32px));max-height:85vh;width:780px;border
   .credential-card{padding:17px}
   .credential-jump{margin-top:14px}
 }
+
+
+/* Speaking engagements are part of Experience, not a separate menu item. */
+.speaking{padding-top:36px;margin-top:49px;border-top:1px solid #C7D0C4}
+.speaking-title{font-size:clamp(28px,3.5vw,40px);line-height:1.1;margin-bottom:22px}
+.speaking-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.speaking-card{background:var(--ivory);border:1px solid #C7D0C4;border-radius:13px;padding:21px;min-width:0;display:flex;flex-direction:column;align-items:flex-start}
+.speaking-meta{font-family:var(--mono);font-size:12px;line-height:1.5;color:var(--cobalt);margin-bottom:10px}
+.speaking-card h3{font-size:22px;line-height:1.23;margin-bottom:10px}
+.speaking-card p{font-size:15px;color:var(--muted);line-height:1.55}
+.speaking-card .link{font-size:14px;margin-top:auto;padding-top:16px}
+@media(max-width:660px){.speaking{margin-top:35px;padding-top:29px}.speaking-grid{grid-template-columns:1fr}.speaking-title{margin-bottom:18px}.speaking-card{padding:17px}}
