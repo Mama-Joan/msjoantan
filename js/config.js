@@ -3,6 +3,6 @@ window.PORTFOLIO = {
   portraitSrc: "assets/joan-portrait.jpg",
   travelPhotoSrc: "",
   notesPhotoSrc: "",
-  publicEmail: "",
+  publicEmail: "ms.joan.tan@gmail.com",
   linkedInUrl: ""
 };

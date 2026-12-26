@@ -52,7 +52,7 @@
       bits.push('<p><a class="link" href="' + config.linkedInUrl + '" target="_blank" rel="noopener noreferrer">LinkedIn profile</a></p>');
     }
     if (bits.length) {
-      contactBody.innerHTML = bits.join("") + '<p class="notice">Public contact details approved for this site.</p>';
+      contactBody.innerHTML = bits.join("");
     }
   }
 
