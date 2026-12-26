@@ -17,3 +17,37 @@ dialog{max-width:min(780px,calc(100% - 32px));max-height:85vh;width:780px;border
 @media(max-width:900px){.shell{width:calc(100% - 48px)}.hero-grid{gap:30px}.hero h1{font-size:clamp(42px,6.4vw,65px)}.portrait .monogram{font-size:90px}.hero{padding-top:65px}.hero-grid{grid-template-columns:1.2fr .8fr}.section{padding:65px 0}.story-grid,.career-layout{gap:30px}.navlinks{gap:16px}.project-visual{padding:15px}.node{font-size:10px;padding:10px 7px}.flow-arrow{font-size:15px}.section-heading{align-items:start}.life-grid{gap:26px}.diagram{gap:5px}.arch-node{font-size:12px;padding:12px 6px}.arch-connect{font-size:17px}}
 @media(max-width:660px){html{scroll-padding-top:70px}.shell{width:calc(100% - 36px)}.nav{height:63px}.menu-toggle{display:block;font-size:13px;font-weight:700}.navlinks{display:none;position:absolute;left:0;right:0;top:63px;background:var(--ivory);padding:20px 18px;border-bottom:1px solid var(--border);flex-direction:column;align-items:stretch;gap:13px}.navlinks.open{display:flex}.navlinks a{padding:8px}.hero{padding:46px 0 24px}.hero-grid,.story-grid,.case-head,.case-grid,.career-layout,.life-grid,.contact .shell{grid-template-columns:1fr;gap:26px}.hero h1{font-size:clamp(36px,10.5vw,49px)}.intro{font-size:18px;margin-top:20px}.hero .location{margin-top:16px}.buttons{margin-top:22px}.portrait-wrap{justify-self:center;max-width:260px;margin-top:9px}.portrait{aspect-ratio:4/4.2;border-radius:85px 85px 12px 12px}.portrait .monogram{font-size:94px}.portrait-caption{right:-7px}.proof{margin-top:35px;padding:20px 0 4px;gap:8px}.proof-item{padding:0 8px}.proof-item strong{font-size:29px}.proof-item span{font-size:11px;line-height:1.45}.section{padding:54px 0}.section-title{font-size:42px}.lede{font-size:16px}.story-copy p{font-size:16px}.story-copy p:first-child{font-size:20px}.story-path{grid-template-columns:1fr;margin-top:27px;gap:9px}.path-card{min-height:0;padding:17px}.path-card .phase{margin-bottom:6px}.section-heading{display:block;margin-bottom:24px}.projects-grid{grid-template-columns:1fr;gap:14px}.project.featured{grid-row:auto}.featured .project-visual{height:260px;padding:15px}.project-body{padding:20px}.project-body h3{font-size:25px}.featured .project-body h3{font-size:30px}.technical-foot{display:block}.technical-foot .link{margin-top:12px}.case-result{justify-self:start;max-width:none;padding:19px}.case-result strong{font-size:42px}.architecture{padding:18px}.diagram{gap:6px}.arch-node{font-size:11px;padding:12px 5px}.arch-node small{font-size:9px}.case-bottom{align-items:start;flex-direction:column}.career-layout{gap:27px}.position{grid-template-columns:83px 1fr;gap:11px}.position h3{font-size:23px}.position p{font-size:14px}.date{font-size:11px}.life-photos{gap:10px}.photo-slot{min-height:190px}.photo-slot.notes{min-height:155px}.life-copy p{font-size:16px}.exploring{grid-template-columns:1fr;gap:16px;margin-top:28px}.contact{padding:50px 0}.contact p{font-size:16px}.contact .btn{justify-self:start}.dialog-inner{padding:22px}.dialog-inner h2{font-size:32px}.rsr-app{grid-template-columns:1.1fr .9fr;padding:11px;gap:8px}.rsr-stop{font-size:9px;padding:6px;gap:5px}.rsr-stop strong{min-width:28px}.map-mini{min-height:150px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+
+/* Expertise and credentials, grouped within Experience. */
+.credential-jump{margin-top:18px;font-size:14px}
+.credentials{margin-top:62px;border-top:1px solid #C7D0C4;padding-top:43px}
+.credentials-title{font-size:clamp(32px,4.3vw,49px);line-height:1.08;max-width:900px}
+.credentials-layout{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:30px;margin-top:32px;align-items:start}
+.credentials-subtitle{font-size:24px;line-height:1.18;margin-bottom:14px}
+.expertise-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.expertise-card,.credential-card{background:var(--ivory);border:1px solid #C7D0C4;border-radius:13px;padding:19px;min-width:0}
+.expertise-card{display:flex;flex-direction:column;min-height:165px}
+.expertise-card h4,.credential-card h4{font-family:var(--heading);font-size:20px;letter-spacing:-.035em;line-height:1.2;margin:0 0 10px}
+.expertise-card p{font-size:15px;line-height:1.55;color:var(--muted);margin:0}
+.expertise-card .skill-keywords{font-family:var(--mono);font-size:11px;color:var(--cobalt);line-height:1.6;margin-top:auto;padding-top:16px;overflow-wrap:anywhere}
+.credential-stack{display:grid;gap:13px}
+.qualification{display:grid;gap:6px;padding:5px 0}
+.qualification+.qualification{margin-top:13px;padding-top:14px;border-top:1px solid #C7D0C4}
+.qualification strong{font-size:16px;line-height:1.35}
+.qualification span{font-family:var(--mono);font-size:12px;color:var(--muted);line-height:1.45}
+.navlinks a[aria-current="location"]:not(.navcontact){color:var(--cobalt)}
+
+@media(max-width:900px){
+  .credentials-layout{grid-template-columns:1fr;gap:27px}
+  .credential-stack{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+  .credentials{margin-top:50px;padding-top:35px}
+}
+@media(max-width:660px){
+  .credentials-layout{margin-top:25px;gap:24px}
+  .credentials{margin-top:42px;padding-top:30px}
+  .credentials-subtitle{font-size:22px}
+  .expertise-grid,.credential-stack{grid-template-columns:1fr}
+  .expertise-card{min-height:0;padding:17px}
+  .credential-card{padding:17px}
+  .credential-jump{margin-top:14px}
+}

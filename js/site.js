@@ -22,6 +22,45 @@
     });
   }
 
+  // Highlight the current top-level navigation group as readers scroll.
+  if (nav) {
+    var links = Array.from(nav.querySelectorAll('a[href^="#"]'));
+    var sections = Array.from(document.querySelectorAll('main > section[id]'));
+    var sectionGroups = { enterprise: "work" };
+    var navFrame = false;
+
+    function updateActiveNav() {
+      navFrame = false;
+      var header = document.querySelector("header");
+      var threshold = (header ? header.offsetHeight : 0) + 24;
+      var current = "";
+      sections.forEach(function (section) {
+        if (section.getBoundingClientRect().top <= threshold) {
+          current = sectionGroups[section.id] || section.id;
+        }
+      });
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 8) {
+        current = "contact";
+      }
+      links.forEach(function (link) {
+        if (link.hash === "#" + current) link.setAttribute("aria-current", "location");
+        else link.removeAttribute("aria-current");
+      });
+    }
+
+    function queueActiveNav() {
+      if (!navFrame) {
+        navFrame = true;
+        window.requestAnimationFrame(updateActiveNav);
+      }
+    }
+
+    window.addEventListener("scroll", queueActiveNav, { passive: true });
+    window.addEventListener("resize", queueActiveNav);
+    window.addEventListener("load", queueActiveNav);
+    queueActiveNav();
+  }
+
   function applyPhoto(selector, src, alt) {
     if (!src) return;
     var slot = document.querySelector(selector);
