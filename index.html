@@ -6,7 +6,7 @@
   <meta name="description" content="Joan Tan: Solutions Engineer, consultant and curious builder. Portfolio of enterprise solutioning and hands-on AI experiments.">
   <title>Joan Tan | Solutions Engineer &amp; AI Builder</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/styles.css?v=20261226-career-columns">
+  <link rel="stylesheet" href="css/styles.css?v=20261227-projects">
 </head>
 <body>
   <a class="skip" href="#main">Skip to main content</a>
@@ -107,11 +107,19 @@
               <div class="rsr-note">Illustrative project preview</div>
             </div>
             <div class="project-body">
-              <div class="project-tag">Personal product · Built &amp; deployed</div>
+              <div class="project-tag">Personal product · Built &amp; deployed · 2026</div>
               <h3>ReadySetRoam</h3>
-              <p>As a mother of two, I know that family travel is rarely as straightforward as an itinerary. I built a collaborative travel planner that turns conversational AI plans into editable, shareable trips.</p>
-              <div class="tag-list"><span class="tag">OpenAI</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Supabase</span><span class="tag">OAuth</span></div>
-              <button type="button" class="link" data-dialog="roam">Read the project story <span class="arrow">↗</span></button>
+              <p>A personalised, AI-assisted travel companion designed for the way families and groups actually travel. Turn conversations with ChatGPT into interactive, editable trips, without rebuilding the itinerary every time plans change.</p>
+              <ul class="project-highlights">
+                <li><strong>Plan my way.</strong> Import and refine itineraries, with separate tracks for different travellers.</li>
+                <li><strong>Share effortlessly.</strong> Keep maps, bookings and tasks in one place; share selected details through a view-only link.</li>
+                <li><strong>Adapt &amp; remember.</strong> Make targeted updates as plans evolve and keep past trips for future reference.</li>
+              </ul>
+              <div class="tag-list"><span class="tag">OpenAI / ChatGPT</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Supabase</span><span class="tag">Google OAuth</span></div>
+              <div class="project-actions">
+                <button type="button" class="link" data-dialog="roam">Read the project story <span class="arrow" aria-hidden="true">↗</span></button>
+                <a class="link project-live" href="https://mama-joan.github.io/readysetroam/" target="_blank" rel="noopener noreferrer">Visit live app <span class="arrow" aria-hidden="true">↗</span></a>
+              </div>
             </div>
           </article>
           <article class="project">
@@ -121,7 +129,7 @@
             <div class="project-body">
               <div class="project-tag">AI-assisted workflow · Prototype</div>
               <h3>AI Qualification Assistant</h3>
-              <p>Turning static MCP qualification documentation into an interactive decision-support tool for customer-facing teams.</p>
+              <p>An interactive decision-support tool that translates a static MCP qualification framework into structured, self-service guidance: when to introduce MCP and what to explore in a customer evaluation.</p>
               <div class="tag-list"><span class="tag">Claude</span><span class="tag">JavaScript</span><span class="tag">HTML/CSS</span></div>
               <button type="button" class="link" data-dialog="qualification">How it works <span class="arrow">↗</span></button>
             </div>
@@ -139,7 +147,7 @@
             <div class="project-body">
               <div class="project-tag">Applied AI · Workflow design</div>
               <h3>SE Productivity Assistant</h3>
-              <p>Exploring how LLMs and MCP can connect account context to more informed, prioritised solutions engineering work.</p>
+              <p>A personal Claude-based workflow that retrieves customer conversation and opportunity context via Gong MCP, surfaces relevant activity and helps prioritise technical engagements.</p>
               <div class="tag-list"><span class="tag">MCP</span><span class="tag">Claude</span><span class="tag">Gong APIs</span></div>
               <button type="button" class="link" data-dialog="productivity">Explore the workflow <span class="arrow">↗</span></button>
             </div>
@@ -385,51 +393,93 @@
     </div>
   </footer>
 
-  <dialog id="roam" aria-labelledby="roam-title">
+  <dialog class="case-study-dialog project-dialog" id="roam" aria-labelledby="roam-title">
     <div class="dialog-inner">
-      <div class="dialog-top"><div class="eyebrow">Personal product</div><button class="dialog-close" type="button" aria-label="Close project">×</button></div>
+      <div class="dialog-top"><div class="eyebrow">Personal product · Built &amp; deployed · 2026</div><button class="dialog-close" type="button" aria-label="Close project">×</button></div>
       <h2 id="roam-title">ReadySetRoam</h2>
-      <p>Family travel involves coordinating different preferences, ages, energy levels and unexpected changes. I wanted a way to bring AI-generated plans into something structured, editable and collaborative.</p>
+      <p class="case-dialog-lede">A personalised travel companion built with AI, designed around how I discover, plan, experience and remember my travels.</p>
+      <div class="buttons project-dialog-cta"><a class="btn primary" data-live-app href="https://mama-joan.github.io/readysetroam/" target="_blank" rel="noopener noreferrer">Visit live application <span class="arrow" aria-hidden="true">↗</span></a></div>
+
+      <h3>The problem: travel planning shouldn't feel like work.</h3>
+      <p>As a mother of two who often travels with family and larger groups, I wanted something that reflected the way we actually travel. After trying multiple planning tools, I kept coming back to three unmet needs.</p>
+      <div class="project-detail-grid">
+        <div><strong>Plan my way</strong><p>Less administrative work and more flexibility for different ages, preferences and schedules.</p></div>
+        <div><strong>Share effortlessly</strong><p>An accessible itinerary that family and friends can navigate without learning another tool.</p></div>
+        <div><strong>Remember &amp; evolve</strong><p>A central place for upcoming journeys and past trips that can inform future adventures.</p></div>
+      </div>
+
       <h3>What I built</h3>
-      <ul>
-        <li>Import conversational AI plans into an editable itinerary.</li>
-        <li>Persist and sync trip data using Supabase/PostgreSQL.</li>
-        <li>Support Google authentication and permission-based trip sharing.</li>
-        <li>Deploy the application and iterate on the user experience.</li>
+      <p>I designed, built and deployed a travel workspace using AI-assisted development, moving from conversational planning to a practical application that I can use for my own trips.</p>
+      <ul class="case-approach">
+        <li><strong>Structured import and updates.</strong> Convert ChatGPT-generated plans into typed trip data. Import entire itineraries or preview targeted changes to existing activities and to-dos.</li>
+        <li><strong>One interactive workspace.</strong> Day-by-day itinerary and maps, separate group tracks, flights, stays, expenses and booking tasks; edit the details as plans change.</li>
+        <li><strong>Persistence and access.</strong> Save trips across devices with Supabase/PostgreSQL and Google sign-in. Generate view-only links for selected trip sections and revoke access when needed.</li>
       </ul>
-      <h3>Technical approach</h3>
-      <div class="mini-flow">AI-generated plan → structured itinerary → React / TypeScript app → Supabase data persistence → authenticated, permission-based sharing</div>
-      <div class="tag-list"><span class="tag">OpenAI / ChatGPT</span><span class="tag">Cursor</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Supabase/PostgreSQL</span><span class="tag">OAuth</span><span class="tag">GitHub Actions</span></div>
-      <h3>What I'm exploring next</h3>
-      <p>How a family travel assistant could help adapt plans around changing weather, delays, children's needs and group preferences while travelling.</p>
-      <div class="buttons"><a class="btn primary" data-live-app href="https://mama-joan.github.io/readysetroam/" target="_blank" rel="noopener noreferrer">Visit live application ↗</a></div>
-      <p class="notice">The cover image is an illustrative mockup, not a verified screenshot. No usage or commercial traction claims are made.</p>
+
+      <h3>One request, two trip updates</h3>
+      <p>A walkthrough of the core AI-assisted interaction:</p>
+      <blockquote class="project-example">“Add an optional pottery workshop at 3 pm on 14 March, and add a to-do to research and book it.”</blockquote>
+      <div class="project-flow-grid" aria-label="Sample AI-guided itinerary update">
+        <div><span class="project-flow-step">01 · ChatGPT</span><strong>Interpret the request</strong><p>Generate a structured update based on the trip schema.</p></div>
+        <div><span class="project-flow-step">02 · ReadySetRoam</span><strong>Validate &amp; preview</strong><p>Preview an optional activity and a booking task against the intended trip.</p></div>
+        <div><span class="project-flow-step">03 · My check</span><strong>Confirm &amp; save</strong><p>Review both changes and confirm before applying them.</p></div>
+      </div>
+      <div class="project-example-result" aria-label="Illustrative preview of the two requested changes">
+        <div><span>Itinerary · 14 Mar · 15:00</span><strong>Pottery workshop <small>Optional</small></strong></div>
+        <div><span>To-do</span><strong>Research and book pottery workshop</strong></div>
+      </div>
+
+      <h3>Technical design: keep AI useful, and the traveller in control.</h3>
+      <div class="mini-flow">Natural-language request → ChatGPT generates schema-based JSON → TypeScript validation &amp; patch preview → user confirmation → React travel workspace → Supabase persistence &amp; shareable guest view</div>
+      <p class="project-tech-note">The import layer validates incoming data against a defined schema. Incremental updates target the existing trip and preview listed changes; the app saves a local backup before applying a patch. This is a deliberate human-in-the-loop workflow, not autonomous AI making bookings or silently rewriting plans.</p>
+      <div class="tag-list"><span class="tag">ChatGPT / OpenAI</span><span class="tag">Cursor</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Leaflet</span><span class="tag">Supabase / PostgreSQL</span><span class="tag">Google OAuth</span><span class="tag">GitHub Actions / Pages</span></div>
+
+      <h3>Product evolution: plan · adapt · remember</h3>
+      <p>My direction is to move from a trip planner to a more contextual travel companion. The next stage is shaped by real family travel needs, including delays, weather changes, children's energy levels and different group priorities.</p>
+      <div class="project-roadmap">
+        <div><span class="roadmap-state built">In use</span><strong>01. Research assistant</strong><p>Discover options and plan itineraries in ChatGPT before importing the structured plan.</p></div>
+        <div><span class="roadmap-state built">Built</span><strong>02. Journey visualisation</strong><p>Bring the plan into interactive maps, editable itineraries and sharing.</p></div>
+        <div><span class="roadmap-state">Exploring</span><strong>03. Personalised planner</strong><p>Build planning around family preferences, past trips and changing needs.</p></div>
+        <div><span class="roadmap-state">Planned</span><strong>04. Agentic travel assistant</strong><p>Explore proactive research, context-aware suggestions and on-the-fly replanning.</p></div>
+      </div>
+
+      <h3>What I learned</h3>
+      <p>Building ReadySetRoam has reinforced that AI alone is not the product. The value comes from understanding a real problem, designing how structured data moves between systems, putting the user in control and iterating on the experience.</p>
+      <p class="notice">The interface illustration and walkthrough use example content. ReadySetRoam is a personal, deployed product; the roadmap describes future exploration, not currently available autonomous capabilities.</p>
     </div>
   </dialog>
 
-  <dialog id="qualification" aria-labelledby="qualification-title">
+  <dialog class="case-study-dialog project-dialog" id="qualification" aria-labelledby="qualification-title">
     <div class="dialog-inner">
-      <div class="dialog-top"><div class="eyebrow">Prototype</div><button class="dialog-close" type="button" aria-label="Close project">×</button></div>
+      <div class="dialog-top"><div class="eyebrow">AI-assisted workflow · Prototype</div><button class="dialog-close" type="button" aria-label="Close project">×</button></div>
       <h2 id="qualification-title">AI Qualification Assistant</h2>
-      <p>Static qualification documentation can be difficult for customer-facing teams to translate into consistent, actionable decisions.</p>
-      <h3>What I built</h3>
-      <p>An interactive decision-support web app that turns MCP qualification guidance into a practical workflow.</p>
-      <h3>Conceptual workflow</h3>
-      <div class="mini-flow">Qualification documentation → structured decision guidance → interactive web interface → actionable next steps</div>
-      <div class="tag-list"><span class="tag">Claude</span><span class="tag">JavaScript</span><span class="tag">HTML/CSS</span></div>
-      <p class="notice">Prototype; no adoption or efficacy metrics are asserted.</p>
+      <p class="case-dialog-lede">Turning a static qualification framework into an interactive decision-support experience for customer-facing teams.</p>
+      <h3>The problem</h3>
+      <p>When emerging technology such as Model Context Protocol (MCP) is introduced, sales teams need to understand whether it is relevant to a customer's objectives before bringing technical resources into the evaluation. Reading a lengthy guidance document is not the same as knowing which questions to ask.</p>
+      <h3>My approach</h3>
+      <p>I used Claude to translate an existing qualification framework into an interactive web app, structuring its guidance into a self-service experience that helps teams assess whether MCP is appropriate and identify what to explore next.</p>
+      <div class="mini-flow">Qualification framework → structured decision guidance → interactive web interface → discovery questions &amp; next steps</div>
+      <div class="tag-list"><span class="tag">Claude</span><span class="tag">JavaScript</span><span class="tag">HTML / CSS</span></div>
+      <h3>What it demonstrates</h3>
+      <p>AI-assisted application development can make complex enablement material more usable. The goal was to put practical guidance in the hands of the people who need it, rather than simply adding another document to read.</p>
+      <p class="notice">Prototype; the underlying internal framework and customer-specific details are not reproduced.</p>
     </div>
   </dialog>
 
-  <dialog id="productivity" aria-labelledby="productivity-title">
+  <dialog class="case-study-dialog project-dialog" id="productivity" aria-labelledby="productivity-title">
     <div class="dialog-inner">
-      <div class="dialog-top"><div class="eyebrow">Workflow design</div><button class="dialog-close" type="button" aria-label="Close project">×</button></div>
+      <div class="dialog-top"><div class="eyebrow">Applied AI · Workflow design</div><button class="dialog-close" type="button" aria-label="Close project">×</button></div>
       <h2 id="productivity-title">SE Productivity Assistant</h2>
-      <p>Enterprise account context can become fragmented across conversations and opportunities. I explored an LLM workflow that retrieves relevant information and synthesises it into more actionable account updates.</p>
-      <h3>Technical approach</h3>
-      <div class="mini-flow">Conversation &amp; opportunity context → retrieval via MCP / Gong APIs → LLM synthesis → account updates &amp; technical priorities</div>
+      <p class="case-dialog-lede">A personal AI-assisted workflow to make fragmented account information more actionable for a solutions engineer.</p>
+      <h3>The problem</h3>
+      <p>Managing multiple enterprise technical evaluations across a region requires staying on top of customer conversations, opportunity updates and changing priorities. The challenge is not a lack of data, but the time spent finding and synthesising the relevant context.</p>
+      <h3>My approach</h3>
+      <p>I designed a workflow inside Claude using Gong's MCP connection, prompts and recurring reviews. It retrieves relevant conversation and opportunity context, synthesises account updates, surfaces notable customer activity and helps me decide which technical engagements need attention.</p>
+      <div class="mini-flow">Conversation &amp; opportunity context → Gong MCP retrieval → Claude synthesis → account updates &amp; technical priorities</div>
       <div class="tag-list"><span class="tag">Claude</span><span class="tag">MCP</span><span class="tag">Gong APIs</span><span class="tag">Prompt engineering</span></div>
-      <p class="notice">Workflow design, not a claim of production deployment. No customer data or internal prompts are shown.</p>
+      <h3>What it demonstrates</h3>
+      <p>Connecting enterprise data to an AI workflow is most valuable when outputs are shaped around a specific role and decision. I focused on prompt design, workflow logic and actionable synthesis, rather than building a standalone application for its own sake.</p>
+      <p class="notice">Private workflow design inside Claude; no internal customer data, prompts or production adoption metrics are shown.</p>
     </div>
   </dialog>
 
